@@ -1,0 +1,16 @@
+# Cattura schermo + OCR
+dxcam==0.3.0
+paddlepaddle==3.3.1
+paddleocr==3.7.0
+numpy==2.3.5
+opencv-python==5.0.0.93
+
+# Traduzione offline
+argostranslate==1.11.0
+
+# Rilevamento automatico della lingua (offline, affidabile su testi corti)
+lingua-language-detector==2.2.0
+
+# Interfaccia, overlay e tasti rapidi globali
+PyQt6==6.11.0
+keyboard==0.13.5

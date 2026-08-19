@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+test_ocr.png
+dist/
+build/
+*.spec.bak
